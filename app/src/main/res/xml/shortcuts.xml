@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="topup"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_topup"
+        android:shortcutShortLabel="@string/shortcut_topup_short"
+        android:shortcutLongLabel="@string/shortcut_topup_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://kointoko.id/id-id"
+            android:targetClass="id.kointoko.app.MainActivity"
+            android:targetPackage="id.kointoko.app" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="cek_transaksi"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_transaksi"
+        android:shortcutShortLabel="@string/shortcut_cek_short"
+        android:shortcutLongLabel="@string/shortcut_cek_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://kointoko.id/id-id/invoices"
+            android:targetClass="id.kointoko.app.MainActivity"
+            android:targetPackage="id.kointoko.app" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="dashboard"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_dashboard"
+        android:shortcutShortLabel="@string/shortcut_dash_short"
+        android:shortcutLongLabel="@string/shortcut_dash_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://kointoko.id/id-id/dashboard"
+            android:targetClass="id.kointoko.app.MainActivity"
+            android:targetPackage="id.kointoko.app" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+</shortcuts>

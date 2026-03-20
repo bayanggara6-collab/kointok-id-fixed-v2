@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KoinToko</string>
+    <string name="shortcut_topup_short">Top Up</string>
+    <string name="shortcut_topup_long">Top Up Game Sekarang</string>
+    <string name="shortcut_cek_short">Cek Transaksi</string>
+    <string name="shortcut_cek_long">Cek Status Transaksi</string>
+    <string name="shortcut_dash_short">Dashboard</string>
+    <string name="shortcut_dash_long">Buka Dashboard</string>
+</resources>
